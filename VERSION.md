@@ -164,3 +164,14 @@
 - Run 16 Word report SHA-256: `cb783ed9f350832f33dae89164785c7aa8c56f166cf710b017137ba15a8a4820`.
 - Run 16 no-code update log SHA-256: `75c0fb1868e9dc6a476bcbe2639a4571ee4dab6827d9e9b6e82576e75e3c3c3b`.
 - Run 16 evidence ZIP SHA-256: `59fe099ed3cbdb70f1bd054c4e648931c54e7e98e474c2e2498c3e0fbf959ac0`.
+
+
+## 2026-11-29 bi-daily milestone maintenance — Run 17
+- Formal release remains **v11.0.0.0**; next major target v12.0.0.0 remains BLOCKED.
+- No runtime source/config/art/API/protocol/Schema change; no version increment; Bug Counter new/fixed/closed = 0/0/0.
+- Latest documented formal source is the 2026-11-20 v11.0.0.0 497-entry archive (SHA-256 ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e), last reverified in Run 16; its binary is unavailable in the Run 17 workspace. Latest physically accessible source remains the 2026-11-15 490-entry archive (CRC PASS; SHA-256 a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9).
+- Static checks on the accessible archive: Integration 488/488; SHA256SUMS 489/489; JSON 56/56; Python 18/18; Unity .meta 145/145 unique GUIDs; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; C# lexical scan 48 files (not compilation).
+- Regression: 16/16 child entries PASS individually; maintenance repeat 5/5; aggregate runner INCOMPLETE after 300-second outer timeout.
+- FP-CLI-001 and FP-NET-002 independently reproduced. QA-AGG-001 remains open.
+- v11.0.0.1 candidate remains unavailable for reconciliation; v12 complete source/art overlay/catalog/manifests remain missing.
+- No new complete project package or runtime network patch generated. Run 17 evidence and design artifacts are in the ChatGPT file workspace; test mirror remains documentation-only.
