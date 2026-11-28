@@ -206,3 +206,12 @@ Candidate diffs and audit reports are not substitutes for a complete v12 source 
 - FP-NET-002: an occupied configured port causes the Hub process to exit with an address-in-use error; no automatic fallback or discovery.
 - No source/runtime/config/art/API/protocol/Schema change, no version increment, no new runtime patch.
 - v12 remains BLOCKED by missing complete Client/Hub Server/Admin source, 12-group art overlay, FieldOperationsCatalog_v12.json and manifests.
+
+
+## 2026-11-29 source verification — Run 18
+- The current Run 18 conversation workspace **does contain** the 2026-11-20 complete v11.0.0.0 archive. It was re-read and re-verified: 1,517,723 bytes; 497 entries; CRC PASS; SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`. This supersedes Run 17's environment-specific statement that this binary was not available in that earlier execution; it does not alter the historical fact about Run 17's workspace.
+- Integration manifest 495/495; SHA256SUMS 496/496; JSON 57/57; Python compileall 18/18; Unity .meta 145/145 with unique GUIDs; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; C# lexical scan 48 files (not compilation).
+- 12/12 self-contained + 4/4 isolated-server tests passed individually; maintenance regression 5/5; Admin Cookie probes 3/3. Aggregate runner INCOMPLETE after 300-second outer timeout.
+- FP-CLI-001 and FP-NET-002 were reproduced in isolated server copies. No source fix was made because the v11.0.0.1 candidate binary remains unavailable for rebase.
+- Formal version remains v11.0.0.0. v12.0.0.0 remains blocked by missing complete v12 Client/Hub/Admin source, 12-group art overlay, FieldOperationsCatalog_v12.json and manifests.
+- Run 18 is documentation-only in this test mirror; no source binaries or runtime patch were uploaded.
