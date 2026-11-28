@@ -162,3 +162,13 @@ All artifacts below are in the ChatGPT file workspace, not uploaded as binaries 
 | FrontlineProtocol_BiDaily_Evidence_2026-11-29.zip | 218,153 bytes; 18 entries; CRC PASS | 5bfc67671d08eb46527ac5e9af7d33e7ab6087c63b580f2586d981c7f84fcf8d | Evidence bundle; internal SHA 17/17 |
 
 Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-256 a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9) and 33-entry release overlay (SHA-256 0e9478cc73271e5b51106111c2b8b15347d63557bcf474224ed30331a29088d5).
+
+
+## 2026-11-29 Daily Maintenance — Run 18
+- Daily Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-11-29_Run18.docx` — 42,328 bytes; SHA-256 `798f6ce39a799e99ec4120cf270fe21208d097537b6f15abbe100efc7162a566`.
+- No-code Word update log: `FrontlineProtocol_v11.0.0.0_No_Code_Change_Update_Log_2026-11-29_Run18.docx` — 39,190 bytes; SHA-256 `ffe8924d8cc07cb63754506a73ee6e763c88ec59ac48e63fcc96a5251c7284d9`.
+- Evidence ZIP: `FrontlineProtocol_Daily_Maintenance_Evidence_2026-11-29_Run18.zip` — 85,484 bytes; 13 entries; CRC PASS; SHA-256 `010dfec6b1bf572bc1746b6c298c143fb5045134b70df8c5dc72d5c1c5f0969b`.
+- Current run re-verified the 2026-11-20 v11.0.0.0 complete archive (1,517,723 bytes; 497 entries; CRC PASS; SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`), integration 495/495, SHA256SUMS 496/496.
+- 16/16 individual regression entry points PASS; maintenance regression 5/5; Admin Cookie probes 3/3. Aggregate runner INCOMPLETE after 300-second outer timeout.
+- FP-CLI-001 and FP-NET-002 were independently reproduced. QA-AGG-001 remains open. FP-SEC-002 is a deployment hardening note regarding unvalidated X-Forwarded-Proto source.
+- No source/runtime/config/art/API/Schema/Realtime Protocol changes; formal version remains v11.0.0.0. No new full source package or runtime patch generated.
