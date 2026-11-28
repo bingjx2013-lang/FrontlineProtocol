@@ -175,3 +175,13 @@
 - FP-CLI-001 and FP-NET-002 independently reproduced. QA-AGG-001 remains open.
 - v11.0.0.1 candidate remains unavailable for reconciliation; v12 complete source/art overlay/catalog/manifests remain missing.
 - No new complete project package or runtime network patch generated. Run 17 evidence and design artifacts are in the ChatGPT file workspace; test mirror remains documentation-only.
+
+
+## 2026-11-29 Run 18 verification
+- Formal version remains **v11.0.0.0**; no source/runtime/config/art/API/Schema/Realtime Protocol change and no version increment.
+- Re-verified current 2026-11-20 complete archive: 1,517,723 bytes; 497 entries; CRC PASS; SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`.
+- Regression: 12/12 self-contained + 4/4 isolated-server entries PASS individually; maintenance repeat 5/5; Admin Cookie probes 3/3. Aggregate runner INCOMPLETE after 300-second outer timeout.
+- Static integrity: integration 495/495; SHA256SUMS 496/496; JSON 57/57; Python 18/18; Unity .meta 145/145 unique GUIDs; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; C# lexical scan 48 files (not compilation).
+- FP-CLI-001 and FP-NET-002 remain OPEN and were reproduced. QA-AGG-001 remains an aggregate test runner issue. FP-SEC-002 is a deployment hardening note; no Bug Counter change.
+- The v11.0.0.1 candidate binary is unavailable in this run and cannot be rebased. Do not create v11.0.0.2 or promote v12.0.0.0.
+- No new complete source package or deployable runtime network patch was generated. Run 18 binaries are in the ChatGPT file workspace, not committed to this GitHub test mirror.
