@@ -191,3 +191,18 @@ Candidate diffs and audit reports are not substitutes for a complete v12 source 
 - Static: integration 495/495; SHA 496/496; JSON 57/57; Python 18/18; Unity meta 145/145 unique GUIDs; OBJ 28 with zero invalid indices; C# lexical scan 48 files (not compilation).
 - FP-CLI-001 re-reproduced; FP-NET-002 confirmed on the formal v11 source (occupied port causes OSError 98; no port fallback or client discovery). No source package or runtime patch was created.
 - v11.0.0.1 candidate binary remains unavailable for reconciliation. v12.0.0.0 remains BLOCKED by missing complete Client/Hub Server/Admin source, art overlay, catalog and manifests.
+
+
+## 2026-11-29 source import and verification — Run 17
+- Formal main repository We-MCS/Project_Frontline-Protocol: main contains only a 28-byte README, size 0 KB, push=false.
+- Legacy We-MCS/Frontline-Protocol: four tree entries, only source-like file is a 3-byte FrontlineAndroidBuild.cs stub, push=false.
+- Test mirror bingjx2013-lang/FrontlineProtocol: 29 documentation/text entries, no Client/Server/Admin source tree, push=true. This run's GitHub changes are documentation-only.
+- Latest documented formal source remains the 2026-11-20 v11.0.0.0 archive (1,517,723 bytes, 497 entries, CRC PASS, SHA-256 ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e), last reverified by Run 16; binary unavailable in Run 17's conversation/Library/mounted workspace.
+- Latest physically accessible source: 2026-11-15 v11.0.0.0 (1,432,078 bytes, 490 entries, CRC PASS, SHA-256 a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9).
+- Historical v11.0.0.1 candidate (508 entries; SHA-256 c918f99eb4370cc0814bea415a88761907597303d01b7b937a554c30444a243d) and 30-entry candidate patch (SHA-256 995e06544b226c842b738653dc0354d2674d3b9ec7910060689342dfa432f499) are not available in Run 17 and remain unreconciled.
+- Static checks on the accessible archive: Integration 488/488; SHA256SUMS 489/489; JSON 56/56; Python compileall 18 files; Unity .meta 145/145 with unique GUIDs; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; C# delimiter scan 48 files (not compilation).
+- Regression: 16/16 individual entry points PASS; maintenance repeat 5/5 PASS; aggregate runner INCOMPLETE after the 300-second outer timeout.
+- FP-CLI-001: /api/meta advertises /ws-alt, authenticated /ws-alt returns 101, /ws returns 404, and Unity bootstrap does not apply meta.websocket_path.
+- FP-NET-002: an occupied configured port causes the Hub process to exit with an address-in-use error; no automatic fallback or discovery.
+- No source/runtime/config/art/API/protocol/Schema change, no version increment, no new runtime patch.
+- v12 remains BLOCKED by missing complete Client/Hub Server/Admin source, 12-group art overlay, FieldOperationsCatalog_v12.json and manifests.
