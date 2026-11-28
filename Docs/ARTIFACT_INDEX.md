@@ -147,3 +147,18 @@ This index records artifacts verified in the current file workspace. It does **n
 - Word no-code update log: `FrontlineProtocol_v11.0.0.0_No_Code_Change_Update_Log_2026-11-28_Run16.docx` — 38,552 bytes; SHA-256 `75c0fb1868e9dc6a476bcbe2639a4571ee4dab6827d9e9b6e82576e75e3c3c3b`.
 - Evidence ZIP: `FrontlineProtocol_Daily_Maintenance_Evidence_2026-11-28_Run16.zip` — 85,569 bytes; 15 entries; CRC PASS; SHA-256 `59fe099ed3cbdb70f1bd054c4e648931c54e7e98e474c2e2498c3e0fbf959ac0`.
 - Formal version remains v11.0.0.0; no runtime source or patch was changed. These generated artifacts are in the ChatGPT file workspace, not committed as binaries here.
+
+
+## 2026-11-29 Bi-Daily Run 17 artifacts
+All artifacts below are in the ChatGPT file workspace, not uploaded as binaries to this repository. No new full source ZIP or deployable runtime patch was generated.
+
+| Artifact | Size | SHA-256 | Classification |
+|---|---:|---|---|
+| FrontlineProtocol_BiDaily_Milestone_Report_2026-11-29.docx | 42,329 bytes | 58cf9f46c1ea877a2107b5503c6487ee686eab90357d669172d320a83e6276e3 | Word milestone report |
+| FrontlineProtocol_v11.0.0.0_No_Code_Change_Update_Log_2026-11-29.docx | 39,647 bytes | fb7ecde29bb90cef429414264c43800154a3d7fd16d7f40dfe09966ec5ce67e1 | Word update log |
+| FrontlineProtocol_v11.0.0.0_Static_Audit_Report_2026-11-29.docx | 40,736 bytes | b455c94e0cc54b2c71c75472eb3a1c6f10138a51d4b47ce9dd1aa0ade1d1f0b4 | Word static audit |
+| FrontlineProtocol_v12.0.0.0_Network_Resilience_Implementation_Spec_2026-11-29.docx | 41,774 bytes | 1b84ab69883511f30cca422c5fa72707dac73865057b8171258a7b78da6a5981 | Design specification only |
+| FrontlineProtocol_v11.0.0.0_Run17_Network_Regression_Probes_TestOnly.zip | 5,086 bytes; 4 entries; CRC PASS | 467923b436bac2bd4c37f5d90a1158cee33b65c43c138cbad104466f74bb6dc6 | Test-only probes, not runtime patch |
+| FrontlineProtocol_BiDaily_Evidence_2026-11-29.zip | 218,153 bytes; 18 entries; CRC PASS | 5bfc67671d08eb46527ac5e9af7d33e7ab6087c63b580f2586d981c7f84fcf8d | Evidence bundle; internal SHA 17/17 |
+
+Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-256 a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9) and 33-entry release overlay (SHA-256 0e9478cc73271e5b51106111c2b8b15347d63557bcf474224ed30331a29088d5).
