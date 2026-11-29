@@ -185,3 +185,17 @@
 - FP-CLI-001 and FP-NET-002 remain OPEN and were reproduced. QA-AGG-001 remains an aggregate test runner issue. FP-SEC-002 is a deployment hardening note; no Bug Counter change.
 - The v11.0.0.1 candidate binary is unavailable in this run and cannot be rebased. Do not create v11.0.0.2 or promote v12.0.0.0.
 - No new complete source package or deployable runtime network patch was generated. Run 18 binaries are in the ChatGPT file workspace, not committed to this GitHub test mirror.
+
+
+## 2026-11-30 daily maintenance — Run 19
+
+- Latest verified maintenance release: **v11.0.0.2** (A=11, B=0, C=0, D=2), upgraded from the physically verified v11.0.0.0 complete project archive.
+- Two reproduced runtime defects were fixed: FP-CLI-001 (Unity applies the validated WebSocket path advertised by `/api/meta`) and FP-NET-002 (bounded HTTP port fallback, actual listener metadata, Admin Panel display and Unity client port scan).
+- API Schema remains v1 with optional additive `bound_http_port`; Realtime Protocol remains v1.
+- Regression: 17/17 individual entries PASS; maintenance repeat 5/5; network discovery repeat 3/3.
+- Static integrity: 63/63 JSON; integration 514/514; SHA256SUMS 515/515; Python 19/19; Unity .meta 145/145; 145 unique GUIDs; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; C# lexical scan 48 files (not compilation).
+- Complete project ZIP: 1,631,499 bytes, 516 entries, CRC PASS, SHA-256 `77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d`.
+- Network runtime patch ZIP: 104,349 bytes, 35 entries, CRC PASS, SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`.
+- QA-AGG-001 remains OPEN; Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak acceptance were not run.
+- Run 19 supersedes earlier Run 18 planning notes that said not to create v11.0.0.2; the actual v11.0.0.0 source was reverified and the v11.0.0.2 package was built and tested from it.
+- The mirror contains documentation only. Binary ZIP/DOCX artifacts remain in the ChatGPT file workspace and were not uploaded to GitHub.
