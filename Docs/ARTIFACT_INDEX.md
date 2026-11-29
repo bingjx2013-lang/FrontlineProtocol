@@ -1,8 +1,24 @@
 # Latest Verified Frontline Artifacts
 
-Status date: **2026-11-27**.
+Status date: **2026-11-30**.
 
-This index records artifacts verified in the current file workspace. It does **not** mean the binary files have been uploaded to this GitHub repository.
+This index records artifacts verified in the current ChatGPT file workspace. Binary packages listed below have **not** been uploaded to this GitHub mirror.
+
+## 2026-11-30 daily maintenance — Run 19
+
+- Actual verified source baseline: v11.0.0.0 complete archive, 1,517,723 bytes, 497 entries, CRC PASS, SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`.
+- New complete project: `FrontlineProtocol_v11.0.0.2_Complete_Project_2026-11-30.zip` — 1,631,499 bytes; 516 entries; CRC PASS; SHA-256 `77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d`.
+- New network/runtime patch: `FrontlineProtocol_v11.0.0.2_Network_Runtime_Patch_2026-11-30.zip` — 104,349 bytes; 35 entries; CRC PASS; SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`.
+- Word update log: `FrontlineProtocol_v11.0.0.2_Update_Log_2026-11-30.docx` — 39,545 bytes; SHA-256 `e913f879a3ab651eaa1ed9c2f507a1840dedb453c695b17bff1da17c858a0ec5`.
+- Daily Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-11-30_Run19.docx` — 39,478 bytes; SHA-256 `4c3358d6aa8f7b54ad77599d0d6a6af6d1f223415cd55945e7a62d5796a0ffa5`.
+- Evidence ZIP: `FrontlineProtocol_Daily_Maintenance_Evidence_2026-11-30_Run19.zip` — 140,085 bytes; 16 entries; CRC PASS; SHA-256 `6c15ded4b04a79d5e2a1d27ea9ee78d78f286898307c5ce9601a0c4b478ce995`.
+- Fixed FP-CLI-001 (apply validated metadata WebSocket path) and FP-NET-002 (bounded port fallback, actual-port metadata, client port scan). Version: v11.0.0.2 (A=11, B=0, C=0, D=2).
+- Regression: 17/17 individual entries PASS; maintenance repeat 5/5; network-discovery repeat 3/3.
+- Static integrity: 63/63 JSON; 514/514 integration manifest; 515/515 SHA256SUMS; 19/19 Python compile; 145/145 Unity .meta; 145 unique GUIDs; 28 OBJ / 1,320 vertices / 928 faces / zero invalid indices; 48 C# lexical scans (not compilation).
+- QA-AGG-001 remains OPEN because the aggregate runner was not used as the final pass criterion. Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak tests were NOT RUN.
+- Formal GitHub main repository remains README-only and not writable through the current connector. This documentation mirror is writable, but the ZIP/DOCX binaries remain in the ChatGPT file workspace and are not committed here.
+
+## Previous verified maintenance history
 
 ## Current complete source and test patch
 
