@@ -1,23 +1,17 @@
-# Frontline Protocol Version Baseline
+# Frontline Protocol Version & Maintenance Status
 
-- Formal release version: **v11.0.0.0** (A=11, B=0, C=0, D=0).
-- Latest verified complete package in the ChatGPT file workspace: **v11.0.0.0 maintenance refresh, 2026-11-20**.
-- Complete package: FrontlineProtocol_v11.0.0.0_Complete_Maintenance_2026-11-20.zip
-- Size: 1,517,723 bytes; 497 ZIP entries; CRC PASS.
-- SHA-256: ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e
-- Network regression test patch: FrontlineProtocol_v11.0.0.0_Network_Regression_Test_Patch_2026-11-20.zip
-- Size: 41,530 bytes; 5 ZIP entries; CRC PASS.
-- Patch SHA-256: c4fa943e9a42f86885522aff3a1b33c067c19902454d090cc6200f0ee4a556c3
-- Update log: 39,501 bytes; SHA-256 19aad9857b38a03e0ef36997efed869c1d53412feed8067cafecd293d71c2ecf
-- Daily report 2026-11-20: 39,949 bytes; SHA-256 36ebfcf2b0b6e7c4a01665c93fc2d51d0e435636b1659d740d367ad674f6fe56
-- Evidence archive 2026-11-20: 143,359 bytes; 19 entries; CRC PASS; SHA-256 02fa5c719c07173d49227933cfc469f0c7a765447401f7648709eb7541023ba5
-- Last verification: **2026-11-22**. The 2026-11-20 complete package was rechecked: 16/16 regression entries passed individually; maintenance regression repeated 5/5; 495/495 integration manifest, 496/496 SHA256SUMS, 57/57 total JSON parse, 145/145 Unity meta pairs, 28 OBJ with zero invalid indices, 48 C# structural scans, and 18 Python files compileall passed.
-- Aggregate Tests/run_regression_suite.py did not complete within the 300-second execution window; it is INCOMPLETE, not PASS. All 16 entries were run individually.
-- No project source/config/art/API/protocol/Schema change was made on 2026-11-21. No new complete project package or runtime network patch was created. Formal version remains v11.0.0.0.
-- The 2026-11-20 patch is test-harness only, not a runtime network patch. The 2026-11-19 package remains the latest runtime network patch.
-- These binary artifacts are available in the ChatGPT file workspace, **not committed to this GitHub repository**. This repository remains a text-only test mirror.
-- Current v12 status: **BLOCKED** — complete v12 Client/Hub Server/Admin source tree, 12-group art overlay, FieldOperationsCatalog_v12.json and v12 manifests are not accessible.
-- Do not promote v11 or a candidate patch as a completed v12 release.
+- **Current formal release:** v11.0.0.2 (A=11, B=0, C=0, D=2).
+- **Latest verified complete project:** `FrontlineProtocol_v11.0.0.2_Complete_Project_2026-11-30.zip` — 1,631,499 bytes; 516 entries; CRC PASS; SHA-256 `77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d`.
+- **Latest verified network runtime patch:** `FrontlineProtocol_v11.0.0.2_Network_Runtime_Patch_2026-11-30.zip` — 104,349 bytes; 35 entries; CRC PASS; SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`.
+- **Previous source baseline:** v11.0.0.0, 2026-11-20 complete archive, SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`.
+- **Cross-module metadata:** Client, 枢纽 server config, Unity bundleVersion and Admin Panel are v11.0.0.2; API Schema v1; Realtime Protocol v1.
+- **Latest verification:** 2026-12-02 Run 20; 17/17 independent regression entries PASS; maintenance repeat 5/5; network discovery repeat 3/3; 514/514 integration manifest; 515/515 SHA256SUMS; 63/63 JSON; 19/19 Python compile; 145/145 Unity .meta; 28 valid OBJ; 48 C# lexical scans (not compilation).
+- **Open QA:** QA-AGG-001 remains INCOMPLETE because the aggregate runner did not return its final summary. Individual test results are reported separately and are not used to claim aggregate completion.
+- **Run 20 change scope:** verification and documentation/packaging correction only. No source/runtime/gameplay/art/API/Schema change; formal version remains v11.0.0.2; no new runtime patch or complete project package.
+- **Binary artifact location:** complete ZIP, network patch ZIP and Word files are in the ChatGPT file workspace; this GitHub repository is a documentation mirror and does not contain those binaries.
+- The v12.0.0.0 handover reference is not a verified source baseline in the current accessible workspace/repositories. Do not infer a release or version jump from a reference number alone.
+
+The maintenance history below is retained as historical record. The current status above supersedes earlier status summaries.
 
 
 ## 2026-11-21 follow-up run 7
@@ -199,3 +193,14 @@
 - QA-AGG-001 remains OPEN; Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak acceptance were not run.
 - Run 19 supersedes earlier Run 18 planning notes that said not to create v11.0.0.2; the actual v11.0.0.0 source was reverified and the v11.0.0.2 package was built and tested from it.
 - The mirror contains documentation only. Binary ZIP/DOCX artifacts remain in the ChatGPT file workspace and were not uploaded to GitHub.
+
+
+## 2026-12-02 verification-only maintenance — Run 20
+
+- Formal release remains **v11.0.0.2**; no code or asset changes and no version increment.
+- Reverified the 1,631,499-byte complete project ZIP (516 entries, CRC PASS) and 104,349-byte network runtime patch ZIP (35 entries, CRC PASS); hashes are recorded in the current status block above.
+- Regression: 17/17 independent entries PASS; maintenance repeat 5/5; network discovery repeat 3/3. Aggregate runner INCOMPLETE; QA-AGG-001 remains open.
+- Static integrity: integration 514/514; SHA256SUMS 515/515; JSON 63/63; Python 19/19; Unity .meta 145/145; OBJ 28 with zero invalid indices; C# lexical scan 48 files (not compilation).
+- Found and corrected a Run 19 top-level checksum-list path-layout defect; corrected list passes 6/6.
+- Updated this repository's leading status block because it still showed v11.0.0.0 while the Run 19 history recorded v11.0.0.2. This mirror remains documentation-only; binaries are not committed.
+- Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak tests were not run.
