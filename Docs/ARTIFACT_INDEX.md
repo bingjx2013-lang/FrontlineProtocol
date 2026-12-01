@@ -1,8 +1,19 @@
 # Latest Verified Frontline Artifacts
 
-Status date: **2026-11-30**.
+Status date: **2026-12-02**.
 
 This index records artifacts verified in the current ChatGPT file workspace. Binary packages listed below have **not** been uploaded to this GitHub mirror.
+
+## 2026-12-02 daily maintenance — Run 20 (verification-only)
+
+- Current verified formal release remains **v11.0.0.2**; no source/runtime/gameplay/art/API/Schema changes and no version increment.
+- Reverified Run 19 complete project ZIP: 1,631,499 bytes; 516 entries; CRC PASS; SHA-256 `77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d`.
+- Reverified Run 19 network runtime patch: 104,349 bytes; 35 entries; CRC PASS; SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`.
+- Regression: 17/17 independent entries PASS; maintenance repeat 5/5; network discovery repeat 3/3. Aggregate runner remains INCOMPLETE / QA-AGG-001 OPEN.
+- Static integrity: 514/514 integration manifest; 515/515 SHA256SUMS; JSON 63/63; Python 19/19; Unity .meta 145/145; OBJ 28 with zero invalid indices; C# lexical scan 48 files (not compilation).
+- Corrected Run 19 top-level checksum list supplied separately after the prior mixed-root list failed for 14 paths that were embedded inside archives.
+- No new complete package or runtime patch generated; the Run 19 binaries remain the latest verified deliverables.
+- Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak tests were NOT RUN.
 
 ## 2026-11-30 daily maintenance — Run 19
 
