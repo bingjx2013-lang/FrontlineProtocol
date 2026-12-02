@@ -31,3 +31,9 @@
 
 ## Not run
 Unity Editor import/compile/Play Mode, CI, Android build/install/device test, Windows 枢纽 host, production TLS/WSS, pressure/soak, and Stage B final visual acceptance were not run.
+
+
+## GitHub documentation sync
+- Updated `VERSION.md`, `Docs/ARTIFACT_INDEX.md`, and added this Run 21 report in the writable documentation mirror.
+- Commits: VERSION `9458d084c4e571d94f6bb6662fb04a38100e71de`; artifact index `782c96fd42b204f1ca3576d78ddb80fdd0e89f02`; daily report `b882dd9d1f524c175d85e7560568c0bfb1165252`.
+- Latest mirror branch head at initial publication: `b882dd9d1f524c175d85e7560568c0bfb1165252`. Only Markdown docs were committed; no source or binary artifacts were uploaded.
