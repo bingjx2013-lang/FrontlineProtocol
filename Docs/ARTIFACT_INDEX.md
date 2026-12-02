@@ -199,3 +199,15 @@ Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-2
 - 16/16 individual regression entry points PASS; maintenance regression 5/5; Admin Cookie probes 3/3. Aggregate runner INCOMPLETE after 300-second outer timeout.
 - FP-CLI-001 and FP-NET-002 were independently reproduced. QA-AGG-001 remains open. FP-SEC-002 is a deployment hardening note regarding unvalidated X-Forwarded-Proto source.
 - No source/runtime/config/art/API/Schema/Realtime Protocol changes; formal version remains v11.0.0.0. No new full source package or runtime patch generated.
+
+
+## 2026-12-03 Daily Maintenance — Run 21
+- Daily Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-12-03_Run21.docx` — 40,179 bytes; SHA-256 `794eb4646b653493e0486993dabf699be306a7cc39ea1a2cbcbf6f41369594e7`.
+- No-code Word update log: `FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-03_Run21.docx` — 38,617 bytes; SHA-256 `a6dd065cb1b499f36faf9ab438ba8b396241b42fc0bf3c1694ca3836c48ab7e1`.
+- Evidence ZIP: `FrontlineProtocol_Run21_Evidence_2026-12-03.zip` — 2,104,371 bytes; SHA-256 `8c6810783b3226870d16c259b56f68cac61950000c15e4a87a4b8bbdc232d9d5`.
+- Run 20 delivery repair bundle: `FrontlineProtocol_Run20_Delivery_Repair_2026-12-03.zip` — 2,091,062 bytes; SHA-256 `9b112f4dda63c2e0aaa9d548f8c793e708c3eabce78407f817035c5578828cd6`.
+- Run 21 daily Markdown: `DAILY_MAINTENANCE_2026-12-03_Run21.md` — SHA-256 `02492e0872b5220e607f9a762e5d86c5f96a6eddef9edf0c031a7f8851d70413`.
+- Latest complete project and runtime network patch remain the Run 19 v11.0.0.2 artifacts; no new source ZIP or runtime patch was generated.
+- 17/17 independent regression entries PASS; aggregate runner INCOMPLETE (QA-AGG-001 OPEN). Static checks: 515/515 hashes, 514/514 integration manifest, 63 JSON, 19 Python, 145 Unity .meta, 28 valid OBJ, 48 C# lexical scans (not compilation).
+- Repaired Run 20 delivery packaging: two Markdown files restored, Run 19 relative paths corrected; Run 20 checksum 8/8 and Run 19 referenced artifact checksum 6/6.
+- No code, gameplay, art, API, Schema or Realtime Protocol changes. External Unity/Android/Windows/CI/production acceptance remains NOT RUN.
