@@ -5,9 +5,10 @@
 - **Latest verified network runtime patch:** `FrontlineProtocol_v11.0.0.2_Network_Runtime_Patch_2026-11-30.zip` — 104,349 bytes; 35 entries; CRC PASS; SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`.
 - **Previous source baseline:** v11.0.0.0, 2026-11-20 complete archive, SHA-256 `ed2c4420a2f0616aef295548c4146cb69f5888a6a603536767011b841c3c333e`.
 - **Cross-module metadata:** Client, 枢纽 server config, Unity bundleVersion and Admin Panel are v11.0.0.2; API Schema v1; Realtime Protocol v1.
-- **Latest verification:** 2026-12-02 Run 20; 17/17 independent regression entries PASS; maintenance repeat 5/5; network discovery repeat 3/3; 514/514 integration manifest; 515/515 SHA256SUMS; 63/63 JSON; 19/19 Python compile; 145/145 Unity .meta; 28 valid OBJ; 48 C# lexical scans (not compilation).
+- **Latest verification:** 2026-12-03 Run 21; 17/17 independent regression entries PASS individually; maintenance repeat 5/5; network discovery repeat 3/3; 514/514 integration manifest; 515/515 SHA256SUMS; 63/63 JSON; 19/19 Python compile; 145/145 Unity .meta; 28 valid OBJ; 48 C# lexical scans (not compilation).
 - **Open QA:** QA-AGG-001 remains INCOMPLETE because the aggregate runner did not return its final summary. Individual test results are reported separately and are not used to claim aggregate completion.
 - **Run 20 change scope:** verification and documentation/packaging correction only. No source/runtime/gameplay/art/API/Schema change; formal version remains v11.0.0.2; no new runtime patch or complete project package.
+- **Run 21 change scope:** independent regression and static verification plus Run 19/20 delivery checksum repair. No source/runtime/gameplay/art/API/Schema change; formal version remains v11.0.0.2.
 - **Binary artifact location:** complete ZIP, network patch ZIP and Word files are in the ChatGPT file workspace; this GitHub repository is a documentation mirror and does not contain those binaries.
 - The v12.0.0.0 handover reference is not a verified source baseline in the current accessible workspace/repositories. Do not infer a release or version jump from a reference number alone.
 
@@ -204,3 +205,13 @@ The maintenance history below is retained as historical record. The current stat
 - Found and corrected a Run 19 top-level checksum-list path-layout defect; corrected list passes 6/6.
 - Updated this repository's leading status block because it still showed v11.0.0.0 while the Run 19 history recorded v11.0.0.2. This mirror remains documentation-only; binaries are not committed.
 - Unity Editor/C# compile/Play Mode, CI, Android build/install/device, Windows host, production TLS/WSS and pressure/soak tests were not run.
+
+
+## 2026-12-03 daily maintenance — Run 21
+- Formal release remains **v11.0.0.2**; no code or asset changes and no version increment.
+- Reverified Run 19 complete project ZIP (1,631,499 bytes; 516 entries; CRC PASS; SHA-256 `77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d`) and network runtime patch ZIP (104,349 bytes; 35 entries; CRC PASS; SHA-256 `ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8`).
+- Patch reconciliation: 31/31 payload files byte-identical to the complete project; one deletion record correctly absent; internal patch checksums 33/33.
+- Regression: 17/17 individual entries PASS; maintenance repeat 5/5; network discovery repeat 3/3. Aggregate runner INCOMPLETE; QA-AGG-001 remains OPEN.
+- Static integrity: 515/515 SHA256SUMS; 514/514 integration manifest; JSON 63/63; Python 19/19; Unity .meta 145/145; OBJ 28 with zero invalid indices; C# lexical scan 48 files (not compilation).
+- Restored the two missing Run 20 Markdown artifacts and corrected the Run 19 relative checksum paths. Run 20 local checksum 8/8; Run 19 referenced artifacts 6/6.
+- No runtime code, gameplay, art, API, Schema or Realtime Protocol change. Unity/Android/Windows/CI/production TLS/WSS/pressure acceptance not run.
