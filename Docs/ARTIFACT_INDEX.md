@@ -202,11 +202,11 @@ Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-2
 
 
 ## 2026-12-03 Daily Maintenance — Run 21
-- Daily Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-12-03_Run21.docx` — 40,449 bytes; SHA-256 `45f2ebd08aab3cab5aac0ecb1c6d22e322e9b7ee52a87ee425b921a2928bc424`.
-- No-code Word update log: `FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-03_Run21.docx` — 38,863 bytes; SHA-256 `4898aa9814c7d2b0ae194a6e2fcece2a065cc61f5f15ca6ec8bdf5d3b9440d07`.
+- Daily Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-12-03_Run21.docx` — 40,626 bytes; SHA-256 `085721b6a0457dce1911d692ab689b6af15641bece676efeff3f80b8c5303bb3`.
+- No-code Word update log: `FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-03_Run21.docx` — 39,003 bytes; SHA-256 `428c393217db34f2f469d0ec4c75e37a90e3d03693bc92157498057dc14371f0`.
 - Evidence ZIP: `FrontlineProtocol_Run21_Evidence_2026-12-03.zip` — 2,104,371 bytes; SHA-256 `8c6810783b3226870d16c259b56f68cac61950000c15e4a87a4b8bbdc232d9d5`.
 - Run 20 delivery repair bundle: `FrontlineProtocol_Run20_Delivery_Repair_2026-12-03.zip` — 2,091,062 bytes; SHA-256 `9b112f4dda63c2e0aaa9d548f8c793e708c3eabce78407f817035c5578828cd6`.
-- Run 21 daily Markdown: `DAILY_MAINTENANCE_2026-12-03_Run21.md` — 3,113 bytes; SHA-256 `e160fc1e83754aefd9d9c306727acce546bb731452fc6787884538a08515a161`.
+- Run 21 daily Markdown: `DAILY_MAINTENANCE_2026-12-03_Run21.md` — 3,195 bytes; SHA-256 `a4963df682ceaab2309125f4383994b4dd0fd7268b2b67d7ac4f1115c890e633`.
 - Latest complete project and runtime network patch remain the Run 19 v11.0.0.2 artifacts; no new source ZIP or runtime patch was generated.
 - 17/17 independent regression entries PASS; aggregate runner INCOMPLETE (QA-AGG-001 OPEN). Static checks: 515/515 hashes, 514/514 integration manifest, 63 JSON, 19 Python, 145 Unity .meta, 28 valid OBJ, 48 C# lexical scans (not compilation).
 - Repaired Run 20 delivery packaging: two Markdown files restored, Run 19 relative paths corrected; Run 20 checksum 8/8 and Run 19 referenced artifact checksum 6/6.
