@@ -206,8 +206,12 @@ Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-2
 - No-code Word update log: `FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-03_Run21.docx` — 38,863 bytes; SHA-256 `4898aa9814c7d2b0ae194a6e2fcece2a065cc61f5f15ca6ec8bdf5d3b9440d07`.
 - Evidence ZIP: `FrontlineProtocol_Run21_Evidence_2026-12-03.zip` — 2,104,371 bytes; SHA-256 `8c6810783b3226870d16c259b56f68cac61950000c15e4a87a4b8bbdc232d9d5`.
 - Run 20 delivery repair bundle: `FrontlineProtocol_Run20_Delivery_Repair_2026-12-03.zip` — 2,091,062 bytes; SHA-256 `9b112f4dda63c2e0aaa9d548f8c793e708c3eabce78407f817035c5578828cd6`.
-- Run 21 daily Markdown: `DAILY_MAINTENANCE_2026-12-03_Run21.md` — 2,883 bytes; SHA-256 `475eeee0bd07df38d68f530abbfb510628e989350e7873635ab835d053200860`.
+- Run 21 daily Markdown: `DAILY_MAINTENANCE_2026-12-03_Run21.md` — 3,113 bytes; SHA-256 `e160fc1e83754aefd9d9c306727acce546bb731452fc6787884538a08515a161`.
 - Latest complete project and runtime network patch remain the Run 19 v11.0.0.2 artifacts; no new source ZIP or runtime patch was generated.
 - 17/17 independent regression entries PASS; aggregate runner INCOMPLETE (QA-AGG-001 OPEN). Static checks: 515/515 hashes, 514/514 integration manifest, 63 JSON, 19 Python, 145 Unity .meta, 28 valid OBJ, 48 C# lexical scans (not compilation).
 - Repaired Run 20 delivery packaging: two Markdown files restored, Run 19 relative paths corrected; Run 20 checksum 8/8 and Run 19 referenced artifact checksum 6/6.
 - No code, gameplay, art, API, Schema or Realtime Protocol changes. External Unity/Android/Windows/CI/production acceptance remains NOT RUN.
+
+
+### Run 21 final artifact hash correction
+The Run 21 Word report, no-code update log, and daily Markdown hashes above reflect the final local artifacts after adding the GitHub documentation synchronization record. The evidence ZIP and Run 20 repair bundle hashes remain unchanged.
