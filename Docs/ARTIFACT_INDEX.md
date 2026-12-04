@@ -236,3 +236,15 @@ The Run 21 Word report, no-code update log, and daily Markdown hashes above refl
 - New local deliverables: Run24 Word report, no-code update log, source preflight audit, v12 milestone specification, evidence ZIP.
 - No Unity Editor/C# compilation/Play Mode/CI/Android build or install/Windows production/TLS-WSS/stress tests were run.
 - Details: `Docs/BI_DAILY_MAINTENANCE_2026-12-05_Run24.md`.
+
+
+## 2026-12-05 periodic source overhaul — Run25
+
+- Report: `FrontlineProtocol_Source_Overhaul_Report_2026-12-05_Run25.docx` — 39,604 bytes; SHA-256 `7ee9a944dd73f205a5498b51a7496abc32907b85f615d578d55996c25a7f5fb2`.
+- Update log: `FrontlineProtocol_Update_Log_2026-12-05_Run25.docx` — 37,464 bytes; SHA-256 `a33f628e1057963d5e105cc74330b20a1e98f351b32d85596a407d07c5dabde0`.
+- Evidence ZIP: `FrontlineProtocol_Run25_Evidence_2026-12-05.zip` — 73,982 bytes; SHA-256 `3d355e0a4d8a0e3e59ff4cdfefdf755a394db16be90bafd6ff8ada4a88d7f6a3`.
+- Reverified physically accessible v11.0.0.0 complete archive: 490 entries, CRC PASS, SHA-256 `a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9`; runtime patch 33 entries, CRC PASS, SHA-256 `0e9478cc73271e5b51106111c2b8b15347d63557bcf474224ed30331a29088d5`.
+- Static: integration 488/488; SHA256SUMS 489/489; JSON 56/56; Python compileall 18/18; Unity .meta/GUID 145/145 unique; OBJ 28 with zero invalid indices; network patch payload 31/31 matches complete archive.
+- Aggregate regression remains INCOMPLETE / QA-AGG-001: 12 self-contained tests and network regression printed PASS, but remaining server-dependent entries and final SUMMARY were not obtained before timeout.
+- No source change; formal version remains v11.0.0.2; runtime Bug counts 0/0/0. The accessible source is older v11.0.0.0 and was not promoted as current.
+- GitHub update is documentation-only in the writable test mirror; no binary source or patch was uploaded.
