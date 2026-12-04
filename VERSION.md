@@ -223,3 +223,12 @@ The maintenance history below is retained as historical record. The current stat
 - Static integrity: 515/515 SHA256SUMS; 514/514 integration manifest; JSON 63/63; Python 19/19; Unity .meta 145/145; OBJ 28 with zero invalid indices; C# lexical scan 48 files (not compilation).
 - Restored the two missing Run 20 Markdown artifacts and corrected the Run 19 relative checksum paths. Run 20 local checksum 8/8; Run 19 referenced artifacts 6/6.
 - No runtime code, gameplay, art, API, Schema or Realtime Protocol change. Unity/Android/Windows/CI/production TLS/WSS/pressure acceptance not run.
+
+
+## 2026-12-05 Run24 verification
+- Formal version remains v11.0.0.2; no source/runtime/art/API/Schema change and no version increment.
+- Run23 recorded 17/17 independent regression entries PASS; aggregate runner remains INCOMPLETE / QA-AGG-001.
+- Run24 reverified locally available historical v11.0.0.0 archives only (complete 490 entries; runtime patch 33 entries; both CRC PASS). These are not the current formal baseline.
+- Latest v11.0.0.2 package hashes remain repository-recorded Run19/Run23 metadata; binaries were not available for recomputation in Run24.
+- Word report, no-code update log, preflight audit, v12 milestone specification and evidence ZIP generated locally; see Docs/BI_DAILY_MAINTENANCE_2026-12-05_Run24.md.
+- Unity Editor, C# compile, Play Mode, CI, Android build/install, Windows host, production TLS/WSS and stress/soak tests NOT RUN.
