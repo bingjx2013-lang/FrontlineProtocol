@@ -1,3 +1,13 @@
+## 2026-12-05 daily maintenance — Run 23
+
+- Word report: `FrontlineProtocol_Daily_Maintenance_Report_2026-12-05_Run23.docx` — 39,259 bytes; SHA-256 `27745052d49dbf9fcc90b68d5f967e1b4a9c27dcce66e4773b8d7e11e172db5b`.
+- No-code update log: `FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-05_Run23.docx` — 37,561 bytes; SHA-256 `7d69a85edec163f020127b0e39d1a8fc5ca2ec1972bc8ab9bb9d4e837641e30f`.
+- Evidence ZIP: `FrontlineProtocol_Run23_Evidence_2026-12-05.zip` — 77,505 bytes; CRC PASS; SHA-256 `64cadf3d19b186658d67f331ee0d61a1b37f2b16148cfa8ec8addf44b2777699`.
+- 17/17 independent regression entries PASS; aggregate runner INCOMPLETE / QA-AGG-001 after 300-second timeout. The 13th network discovery test was rerun separately and passed.
+- Static checks: integration 514/514; SHA256SUMS 515/515; network patch SHA 33/33; JSON 63/63; Python 19/19; .meta 145/145; OBJ 28 valid; Art asset regression PASS.
+- No source/runtime/gameplay/art/API/Schema change; formal version remains v11.0.0.2; Bug counts 0/0/0. No new complete project ZIP or runtime patch generated.
+- Binary v11.0.0.2 packages remain in the ChatGPT file workspace; this mirror contains documentation only.
+
 # Latest Verified Frontline Artifacts
 
 Status date: **2026-12-02**.
