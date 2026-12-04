@@ -1,3 +1,11 @@
+## 2026-12-05 Run 23 verification
+- Reverified v11.0.0.2 complete project ZIP: 1,631,499 bytes, 516 entries, CRC PASS, SHA-256 77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d.
+- Reverified runtime network patch: 104,349 bytes, 35 entries, CRC PASS, SHA-256 ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8.
+- 17/17 independent regression entries passed individually (13 self-contained + 4 isolated hub tests). Aggregate runner exceeded its 300-second execution window and remains INCOMPLETE / QA-AGG-001; the 13th network discovery test was rerun independently and passed.
+- Static integrity: 514/514 integration manifest; 515/515 SHA256SUMS; network patch SHA 33/33; JSON 63/63; Python 19/19; Unity .meta 145/145 paired and unique; OBJ 28 / 1,320 vertices / 928 faces / zero invalid indices; art asset regression PASS.
+- No code/config/gameplay/art/API/Schema/Realtime Protocol changes; Bug Counter 0/0/0; formal version remains v11.0.0.2. No new project ZIP or runtime patch was generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android, Windows production host, TLS/WSS and stress/soak tests NOT RUN.
+
 # Frontline Protocol Version & Maintenance Status
 
 - **Current formal release:** v11.0.0.2 (A=11, B=0, C=0, D=2).
