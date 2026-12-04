@@ -225,3 +225,14 @@ Historical reference only: 2026-11-15 v11.0.0.0 complete ZIP (490 entries, SHA-2
 
 ### Run 21 final artifact hash correction
 The Run 21 Word report, no-code update log, and daily Markdown hashes above reflect the final local artifacts after adding the GitHub documentation synchronization record. The evidence ZIP and Run 20 repair bundle hashes remain unchanged.
+
+
+## 2026-12-05 bi-daily maintenance — Run24
+
+- Formal version remains **v11.0.0.2**; verification/specification only, no source change or release.
+- Run23: 17/17 independent tests passed; aggregate remains INCOMPLETE / QA-AGG-001.
+- Run24 reverified the locally available historical v11.0.0.0 complete archive (490 entries, CRC PASS) and historical runtime patch (33 entries, CRC PASS); neither is the current formal baseline.
+- Latest v11.0.0.2 binary hashes remain the recorded Run19/Run23 values; binaries were not available for recomputation in Run24.
+- New local deliverables: Run24 Word report, no-code update log, source preflight audit, v12 milestone specification, evidence ZIP.
+- No Unity Editor/C# compilation/Play Mode/CI/Android build or install/Windows production/TLS-WSS/stress tests were run.
+- Details: `Docs/BI_DAILY_MAINTENANCE_2026-12-05_Run24.md`.
