@@ -248,3 +248,12 @@ The Run 21 Word report, no-code update log, and daily Markdown hashes above refl
 - Aggregate regression remains INCOMPLETE / QA-AGG-001: 12 self-contained tests and network regression printed PASS, but remaining server-dependent entries and final SUMMARY were not obtained before timeout.
 - No source change; formal version remains v11.0.0.2; runtime Bug counts 0/0/0. The accessible source is older v11.0.0.0 and was not promoted as current.
 - GitHub update is documentation-only in the writable test mirror; no binary source or patch was uploaded.
+
+
+## 2026-12-07 bi-daily maintenance — Run26
+- Word milestone report: FrontlineProtocol_BiDaily_Milestone_Report_2026-12-07_Run26.docx — 38,728 bytes; SHA-256 d167e2581234754ae0308379a77d9f37c9c0b6f08bcd840f9baee6b1b5896278.
+- No-code update log: FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-07_Run26.docx — 37,317 bytes; SHA-256 e752019ac6082aae586500aad4db967b0df92b36ccde12fa7e0af2fdc36ee180.
+- Source preflight audit: FrontlineProtocol_Source_Preflight_Audit_2026-12-07_Run26.docx — 37,596 bytes; SHA-256 099d3192cf8d0cc2392879cd830d357a4d337e81f6f50f8108c28bf062f3af37.
+- Evidence ZIP: FrontlineProtocol_Run26_Evidence_2026-12-07.zip — 108,438 bytes; 5 entries; CRC PASS; SHA-256 535a92c6e8e868bca5fd331abeb26bc97d25a83e41e2d6da2917191c87b3847b.
+- Formal version remains v11.0.0.2; no source change or runtime patch. FP-OVH-001/002 remain candidates from older v11.0.0.0 source only.
+- Details: Docs/BI_DAILY_MAINTENANCE_2026-12-07_Run26.md.
