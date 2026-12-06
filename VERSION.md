@@ -232,3 +232,11 @@ The maintenance history below is retained as historical record. The current stat
 - Latest v11.0.0.2 package hashes remain repository-recorded Run19/Run23 metadata; binaries were not available for recomputation in Run24.
 - Word report, no-code update log, preflight audit, v12 milestone specification and evidence ZIP generated locally; see Docs/BI_DAILY_MAINTENANCE_2026-12-05_Run24.md.
 - Unity Editor, C# compile, Play Mode, CI, Android build/install, Windows host, production TLS/WSS and stress/soak tests NOT RUN.
+
+
+## 2026-12-07 Run26 maintenance
+- Formal release remains v11.0.0.2; no source or asset release was produced.
+- Run26 rechecked repository and artifact metadata. The latest v11.0.0.2 full-project and runtime-patch hashes remain historical records; binaries were not available for recomputation in this run.
+- Run25 source audit examined v11.0.0.0 only and identified FP-OVH-001 / FP-OVH-002 as candidates. They are not confirmed against v11.0.0.2.
+- Run26 deliverables are documentation/evidence only; no full project ZIP or runtime patch generated.
+- Details: Docs/BI_DAILY_MAINTENANCE_2026-12-07_Run26.md.
