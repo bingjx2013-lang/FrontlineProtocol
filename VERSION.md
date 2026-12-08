@@ -1,3 +1,13 @@
+## 2026-12-09 Run27 verification
+- Rechecked repository metadata, VERSION.md, ARTIFACT_INDEX.md, Run26 maintenance record and Run25 source audit.
+- Formal release remains v11.0.0.2; no source or asset change was made.
+- Latest v11.0.0.2 complete project and network runtime patch remain represented by historical checksum records; binary archives were not available in Run27 and hashes were not recomputed.
+- Documentation mirror contains no Client / 枢纽 / Admin source tree. Formal source repository remains README-only / not writable per latest verified handover.
+- FP-OVH-001 and FP-OVH-002 remain older v11.0.0.0 audit candidates, not confirmed against v11.0.0.2.
+- No complete project ZIP or installable runtime patch generated. Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, production TLS/WSS and stress/soak NOT RUN.
+- Next major target is v12.0.0.0, not released.
+- Run27 evidence ZIP: 5 entries, CRC PASS, SHA-256 354b758df0d769c93926b2fab3a0b073300dc1c41c54cbcdb5f19579fe916a4a.
+
 ## 2026-12-05 Run 23 verification
 - Reverified v11.0.0.2 complete project ZIP: 1,631,499 bytes, 516 entries, CRC PASS, SHA-256 77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d.
 - Reverified runtime network patch: 104,349 bytes, 35 entries, CRC PASS, SHA-256 ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8.
