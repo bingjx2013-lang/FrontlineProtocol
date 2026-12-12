@@ -250,3 +250,15 @@ The maintenance history below is retained as historical record. The current stat
 - Run25 source audit examined v11.0.0.0 only and identified FP-OVH-001 / FP-OVH-002 as candidates. They are not confirmed against v11.0.0.2.
 - Run26 deliverables are documentation/evidence only; no full project ZIP or runtime patch generated.
 - Details: Docs/BI_DAILY_MAINTENANCE_2026-12-07_Run26.md.
+
+
+## 2026-12-13 Run30 verification
+- Formal release remains v11.0.0.2; no source or asset change.
+- Latest mirror commit: 44c5a7ad1516a8b4dab3c1757135c666926a8840, documentation-only Run28 record.
+- Main tree contains Docs, VERSION.md and README.md only; no Client / Hub Server / Admin source tree.
+- Run28 audited historical v11.0.0.0 only (490 entries; 1,432,078 bytes; CRC PASS; SHA-256 a2c1e21c12e9076c96394228dfa18be07b8c9a7260183b6bda995933aa1198c9), not v11.0.0.2.
+- Current v11.0.0.2 complete project and network patch binaries were not available for recomputation in Run30; historical checksums remain references only.
+- Run28 isolated Hub maintenance/network/WebSocket/v11 metadata tests passed on historical source; aggregate suite not run. FP-CLI-001/FP-NET-002 need recheck against v11.0.0.2; FP-SEC-001 production TLS/WSS unverified; FP-CODE-001 deferred; QA-AGG-001 unresolved.
+- Run30 Word report, no-code update log, source preflight audit and evidence ZIP generated locally. No complete project ZIP or installable runtime patch generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, Windows production host, production TLS/WSS and stress/soak NOT RUN.
+- Next major target remains v12.0.0.0 only if v11.0.0.2 is still the latest formal release.
