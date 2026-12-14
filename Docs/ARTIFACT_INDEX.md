@@ -265,3 +265,11 @@ The Run 21 Word report, no-code update log, and daily Markdown hashes above refl
 - Evidence ZIP: FrontlineProtocol_Run26_Evidence_2026-12-07.zip — 108,438 bytes; 5 entries; CRC PASS; SHA-256 535a92c6e8e868bca5fd331abeb26bc97d25a83e41e2d6da2917191c87b3847b.
 - Formal version remains v11.0.0.2; no source change or runtime patch. FP-OVH-001/002 remain candidates from older v11.0.0.0 source only.
 - Details: Docs/BI_DAILY_MAINTENANCE_2026-12-07_Run26.md.
+
+
+## 2026-12-15 maintenance — Run31
+- Word milestone report: FrontlineProtocol_BiDaily_Milestone_Report_2026-12-15_Run31.docx — 38,934 bytes; SHA-256 06776e5fbbbb61ef1e2d19af27e505400b66bc2772b91f08b8abc4fce24a737d.
+- No-code update log: FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-15_Run31.docx — 37,464 bytes; SHA-256 b073e6c06c27ebd91760939fcae9da79e505aebb22537ac3e20c4972b29c0d1f.
+- Source preflight audit: FrontlineProtocol_Source_Preflight_Audit_2026-12-15_Run31.docx — 37,614 bytes; SHA-256 8548d67151923b338f4973b50b6c7d65622fc2ffc63efeae3418900b08521b78.
+- Evidence ZIP: FrontlineProtocol_Run31_Evidence_2026-12-15.zip — 108,597 bytes; 5 entries; CRC PASS; SHA-256 3aa8b64e0c1b7a2f0e6bb43d8f103299d03707123c01b2fa018ee0ec0331db50.
+- No source/art changes; formal version remains v11.0.0.2. No complete project ZIP or runtime patch generated. DOC-INDEX-001 recorded.
