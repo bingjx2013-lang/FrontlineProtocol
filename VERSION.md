@@ -262,3 +262,14 @@ The maintenance history below is retained as historical record. The current stat
 - Run30 Word report, no-code update log, source preflight audit and evidence ZIP generated locally. No complete project ZIP or installable runtime patch generated.
 - Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, Windows production host, production TLS/WSS and stress/soak NOT RUN.
 - Next major target remains v12.0.0.0 only if v11.0.0.2 is still the latest formal release.
+
+
+## 2026-12-15 bi-daily maintenance — Run31
+- Re-read VERSION.md, ARTIFACT_INDEX.md, Run30 maintenance record and SOURCE_IMPORT_STATUS.md.
+- Formal version remains v11.0.0.2; v12.0.0.0 remains the next major target and is not verified as released.
+- Documentation drift DOC-INDEX-001: VERSION.md and ARTIFACT_INDEX.md top sections still ended at Run27 while a Run30 maintenance record exists. Run31 records this reconciliation requirement.
+- Documentation mirror has no Client, Hub Server (枢纽), or Admin source tree. Current local workspace did not contain the v11.0.0.2 complete project ZIP or runtime network patch ZIP; their previously recorded hashes remain historical and were not recomputed this run.
+- No source, API, Schema, Realtime Protocol, configuration, or art changes; no full project ZIP or installable runtime patch generated.
+- Run30 evidence ZIP rechecked: 5 entries, CRC PASS, 109,120 bytes, SHA-256 0ddd278ba24bc1347ff45df58217f23b9bbbff1ae5da58c1203d57a4cd718a29.
+- Run31 Word report, no-code update log, source preflight audit and evidence ZIP generated. New evidence ZIP: 5 entries, CRC PASS, SHA-256 3aa8b64e0c1b7a2f0e6bb43d8f103299d03707123c01b2fa018ee0ec0331db50.
+- Unity Editor, C# compile, Play Mode, CI, Android build/install/device, production TLS/WSS, stress/soak NOT RUN.
