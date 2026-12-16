@@ -1,3 +1,13 @@
+## 2026-12-17 Run32 verification
+- Rechecked repository metadata, recursive main tree, recent commits, VERSION.md, ARTIFACT_INDEX.md, Run31 record, and formal source repository trees.
+- Formal release remains v11.0.0.2; v12.0.0.0 is the next major target, not a verified release.
+- Documentation mirror has no complete Client / Hub Server / Admin source tree. Formal We-MCS repositories remain placeholders only.
+- v11.0.0.2 project and network runtime patch binaries were not present in the current workspace; historical checksums were not recomputed.
+- Run31 exists in the mirror, but this file's top entry and ARTIFACT_INDEX top entry still start with Run27; Run32 records this ordering issue.
+- No source/runtime/API/Schema/art changes, no version increment, no complete project ZIP or runtime patch generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, production TLS/WSS and stress/soak NOT RUN.
+- Run32 Word report, no-code update log, preflight audit and evidence ZIP were generated locally; evidence ZIP CRC PASS.
+
 ## 2026-12-09 Run27 verification
 - Rechecked repository metadata, VERSION.md, ARTIFACT_INDEX.md, Run26 maintenance record and Run25 source audit.
 - Formal release remains v11.0.0.2; no source or asset change was made.
