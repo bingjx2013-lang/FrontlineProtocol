@@ -1,3 +1,11 @@
+## 2026-12-23 Run35 verification
+- Rechecked GitHub recent commits, VERSION.md, ARTIFACT_INDEX.md and Run34 maintenance record. Latest pre-Run35 commit: ed6eb382e7f4b6880e2849042d8698c771eadc89 (2026-12-20T16:42:49Z), Run34 artifact index.
+- Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
+- ARTIFACT_INDEX records historical v11.0.0.2 complete ZIP (1,631,499 bytes; 516 entries; SHA-256 77ae90174901414019bacdb95967220cbfb890434a63f17f624a9b8ca857a95d) and runtime patch (104,349 bytes; 35 entries; SHA-256 ccf1bd6ffa56a6f2955f3900060fc25d1d47a61085ad2ac4678b04b9ba8877c8). These are historical manifest values; the binaries were not present in the current /mnt/data workspace and were not rehashed this run.
+- Run35 generated a Word milestone report, no-code update log, source preflight audit and evidence ZIP. Evidence ZIP: 5 entries, CRC PASS, SHA-256 c0bc59c4ac0b71bef9d80b748fd7c3ea4319d4c57281576ad7d83969c1f1ecae.
+- No source/runtime/API/Schema/Realtime Protocol/art changes; no version increment; no complete project ZIP or runtime network patch generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, production TLS/WSS, stress/soak NOT RUN.
+
 ## 2026-12-21 Run34 verification
 - Rechecked documentation mirror and local artifacts; latest commit before Run34 was Run33 index commit 0ff954f530c418c77a367669475b407b6dddecaf.
 - Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified target.
