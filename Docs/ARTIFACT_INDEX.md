@@ -1,3 +1,10 @@
+## 2026-12-25 Run36
+- Word milestone report: FrontlineProtocol_BiDaily_Milestone_Report_2026-12-25_Run36.docx — 38,730 bytes; SHA-256 33ebcffbde02a407561239bfcca557a3d4e3154aa417d081aa39c56f94a5fb06.
+- No-code update log: FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-25_Run36.docx — 37,339 bytes; SHA-256 bc0dde348eb7793664891ee3880aac7183ea28bc8e2c1a0c294372e461073d50.
+- Source preflight audit: FrontlineProtocol_Source_Preflight_Audit_2026-12-25_Run36.docx — 37,614 bytes; SHA-256 3cabdb00b873e00e17beece5015c7fc7a467486ff48beac3b2dd7ce9f8dfbe6b.
+- Evidence ZIP: FrontlineProtocol_Run36_Evidence_2026-12-25.zip — 108,166 bytes; 5 entries; CRC PASS; SHA-256 67a2d0c92f0676666a37bfa3a58f3a700164c950228033650d367484a8733444.
+- Formal version remains v11.0.0.2; no source/art change; no full project ZIP or runtime network patch generated.
+
 ## 2026-12-23 Run35 verification
 - Rechecked GitHub recent commits, VERSION.md, ARTIFACT_INDEX.md and Run34 maintenance record. Latest pre-Run35 commit: ed6eb382e7f4b6880e2849042d8698c771eadc89 (2026-12-20T16:42:49Z), Run34 artifact index.
 - Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
