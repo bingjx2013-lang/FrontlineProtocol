@@ -1,3 +1,12 @@
+## 2026-12-25 Run36 verification
+- Rechecked latest commits, VERSION.md, ARTIFACT_INDEX.md and Run35 record. Latest pre-Run36 commit: ac98a468700190144ef013982fd1391ca33fd94f (2026-12-22T16:49:32Z).
+- Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified target.
+- Local workspace did not contain the formal v11.0.0.2 complete project ZIP or runtime network patch ZIP; historical hashes were not recomputed.
+- SOURCE_IMPORT_STATUS.md returned 404; status unknown.
+- Run36 generated Word report, no-code update log, preflight audit and evidence ZIP. Evidence ZIP: 5 entries, CRC PASS, SHA-256 67a2d0c92f0676666a37bfa3a58f3a700164c950228033650d367484a8733444.
+- No source/runtime/API/Schema/Realtime Protocol/art changes; no version increment; no full project ZIP or runtime network patch generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, production TLS/WSS, stress/soak NOT RUN.
+
 ## 2026-12-23 Run35 verification
 - Rechecked GitHub recent commits, VERSION.md, ARTIFACT_INDEX.md and Run34 maintenance record. Latest pre-Run35 commit: ed6eb382e7f4b6880e2849042d8698c771eadc89 (2026-12-20T16:42:49Z), Run34 artifact index.
 - Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
