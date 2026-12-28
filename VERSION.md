@@ -1,3 +1,11 @@
+## 2026-12-29 Run38 verification
+- Latest pre-Run38 commit: 4c210e088efb401dc2b5189986c9939047a538c7 (2026-12-26T17:10:12Z).
+- Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
+- Current workspace contains Run31–Run37 maintenance docs/evidence, but no v11.0.0.2 complete project ZIP or matching runtime network patch ZIP.
+- SOURCE_IMPORT_STATUS.md is readable; its historical status records no complete Client/Hub/Admin source tree in the documentation mirror.
+- Run38 generated Word milestone report, no-code update log, source preflight audit and evidence ZIP. Evidence ZIP: 5 entries, CRC PASS, SHA-256 fb9e65d4d1d4a55e43f6dcf9c50c9f3d79f4fed6ca568b5c54e47797ed3ae0a7.
+- No source/runtime/API/Schema/Realtime Protocol/art changes; no version increment; no full project ZIP or runtime network patch generated.
+- Unity Editor, C# compilation, Play Mode, CI, Android build/install/device, production TLS/WSS, stress/soak NOT RUN.
 ## 2026-12-27 Run37 verification
 - Latest pre-Run37 commit: 6935069cc307611e956104cada4a990af6d2c859 (2026-12-24T17:16:00Z).
 - Formal release remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
