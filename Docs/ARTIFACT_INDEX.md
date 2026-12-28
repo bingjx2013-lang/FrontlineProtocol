@@ -1,3 +1,9 @@
+## 2026-12-29 Run38
+- Word milestone report: FrontlineProtocol_BiDaily_Milestone_Report_2026-12-29_Run38.docx — 38,932 bytes; SHA-256 d9bc6f05eb2b2a0e3ceadb4ed1b89ddaa027541ea67403e19fcf10ff0dd01892.
+- No-code update log: FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-29_Run38.docx — 37,354 bytes; SHA-256 21b962556b8aecc2d3455214d0498c3cd097ec10f722c4fce4fbe3ae776f7be2.
+- Source preflight audit: FrontlineProtocol_Source_Preflight_Audit_2026-12-29_Run38.docx — 37,576 bytes; SHA-256 04cf23f72b5366c8e5be61134553f0e9e92f712e1247d77b1cdda5e3e532c171.
+- Evidence ZIP: FrontlineProtocol_Run38_Evidence_2026-12-29.zip — 108,374 bytes; 5 entries; CRC PASS; SHA-256 fb9e65d4d1d4a55e43f6dcf9c50c9f3d79f4fed6ca568b5c54e47797ed3ae0a7.
+- Formal version remains v11.0.0.2; no source/art changes; no full project ZIP or runtime network patch generated.
 ## 2026-12-27 Run37
 - Word milestone report: FrontlineProtocol_BiDaily_Milestone_Report_2026-12-27_Run37.docx — 38,856 bytes; SHA-256 79746bf0b5e18320e2600b53c18931641fcac02723361af51e8dac3695aedfbf.
 - No-code update log: FrontlineProtocol_v11.0.0.2_No_Code_Change_Update_Log_2026-12-27_Run37.docx — 37,382 bytes; SHA-256 2028d8c04ed3c34d4798393f3ad09d4696cffbf25ea7de9919b9a04d860a305a.
