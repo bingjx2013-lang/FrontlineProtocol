@@ -1,3 +1,13 @@
+## 2027-01-02 Run40 verification
+- Documented metadata version remains v11.0.0.2; v12.0.0.0 remains an unverified next-major target.
+- Documentation mirror bingjx2013-lang/FrontlineProtocol is size=842 KB, main, push=true; pre-Run40 latest commit 73f4551b8afc1dbb0f1cb677aa5b95e4f86bdec6; recursive tree 71 entries and no Client / Hub Server (枢纽) / Admin source tree.
+- Formal repository We-MCS/Project-Frontline-Protocol remains size=0, main, push=false.
+- ARTIFACT_INDEX historically records v11.0.0.2 complete project and runtime patch hashes; current Library ZIP inventory surfaced v11.0.0.0 binaries only. v11.0.0.2 binaries were not available for revalidation in Run40.
+- No source, runtime, API, Schema, Realtime Protocol or art changes; no complete project ZIP or runtime network patch generated.
+- Run40 Word milestone report, no-code update log, source preflight audit and evidence ZIP generated locally.
+- Unity Editor, C# compile, Play Mode, CI, Android build/install/device, production TLS/WSS and stress/soak tests NOT RUN.
+- Details: Docs/BI_DAILY_MAINTENANCE_2027-01-02_Run40.md.
+
 ## 2026-12-31 Run39 verification
 - Documented metadata version remains v11.0.0.2; latest complete-source inventory entry is v11.0.0.0; formal reproducible release baseline remains UNVERIFIED.
 - The documentation mirror contains no Client / Hub Server (枢纽) / Admin source tree. Formal repository We-MCS/Project-Frontline-Protocol is empty (size=0); current connector has pull=true / push=false.
